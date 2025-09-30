@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Winter ARC 2025</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="liquid-bg" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+    </div>
+
+    <header class="app-header glass">
+      <h1>Winter ARC 2025</h1>
+      <div class="date-range">Oct 1 – Dec 31, 2025</div>
+      <div class="badge total-days" id="totalDays" aria-label="Total days in period"></div>
+    </header>
+
+    <main class="layout">
+      <section class="habits-panel glass tilt">
+        <form id="addHabitForm" class="add-habit">
+          <input id="habitNameInput" type="text" placeholder="New habit name" aria-label="New habit name" required />
+          <button type="submit" class="btn primary">Add Habit</button>
+        </form>
+
+        <ul id="habitList" class="habit-list" aria-label="Habits"></ul>
+      </section>
+
+      <section class="grid-panel glass tilt">
+        <div class="grid-header" id="dateHeader" role="row" aria-label="Dates header"></div>
+        <div class="grid-body" id="gridBody" role="table" aria-label="Habit completion grid"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Data is saved locally in your browser.</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+
+
